@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Jyothika — AI Video Editor and creative content creator portfolio.">
+<title>Jyothika | AI Video Editor Portfolio</title>
+<style>
+:root{--bg:#090b13;--panel:#111522;--panel2:#151b2b;--text:#f4f5fb;--muted:#a4abc0;--line:rgba(255,255,255,.1);--purple:#a78bfa;--cyan:#67e8f9;--green:#86efac}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,rgba(124,58,237,.17),transparent 34%),radial-gradient(ellipse at 0% 35%,rgba(34,211,238,.08),transparent 28%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--purple)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}
+.hero{padding:88px 0 72px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}h1{font-size:clamp(48px,7vw,78px);line-height:1.02;letter-spacing:-.055em;margin:18px 0 20px}.gradient{background:linear-gradient(100deg,var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.intro{font-size:18px;color:var(--muted);max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(100deg,#8b5cf6,#06b6d4);color:#080a12;border:0}.btn:hover{transform:translateY(-2px)}.hero-card{background:linear-gradient(145deg,rgba(167,139,250,.17),rgba(17,21,34,.95) 50%);border:1px solid var(--line);border-radius:26px;padding:28px;min-height:330px;position:relative;overflow:hidden}.hero-card:after{content:"";position:absolute;width:210px;height:210px;border:1px solid rgba(103,232,249,.25);border-radius:50%;right:-55px;top:-55px;box-shadow:0 0 0 25px rgba(103,232,249,.03),0 0 0 55px rgba(103,232,249,.025)}.hero-card .big{font-size:78px;font-weight:900;line-height:1;letter-spacing:-.08em;color:rgba(255,255,255,.92);margin:25px 0 15px}.hero-card p{color:var(--muted);max-width:270px}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag{font-size:12px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:#d7d9e5;background:rgba(255,255,255,.035)}
+section{padding:54px 0}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:25px}.kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--purple);font-weight:800}h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.04em;line-height:1.15;margin:7px 0}.sub{color:var(--muted);max-width:630px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:22px;min-height:220px}.card h3{margin:13px 0 7px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}.iconbox{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:rgba(167,139,250,.13);font-size:20px}.project{padding:0;overflow:hidden}.project-visual{height:175px;padding:20px;display:flex;align-items:end;position:relative;overflow:hidden;background:linear-gradient(135deg,#272044,#131827)}.project-visual:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;right:10%;top:-60px;background:radial-gradient(circle,rgba(103,232,249,.35),transparent 70%)}.project-visual .format{position:relative;z-index:1;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#e9e5ff}.project-body{padding:20px}.status{display:inline-block;border-radius:999px;padding:5px 9px;font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}.completed{background:rgba(134,239,172,.12);color:var(--green)}.concept{background:rgba(167,139,250,.15);color:#c4b5fd}.project-body h3{margin:12px 0 7px}.project-body p{font-size:13px;color:var(--muted)}.project-body .tagrow{margin-top:15px}.note{border:1px solid rgba(103,232,249,.2);background:rgba(103,232,249,.055);border-radius:15px;padding:15px 17px;color:#c7d6e3;font-size:13px;margin-top:18px}
+.skillgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.skillbox{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:20px}.skillbox h3{font-size:15px;margin:0 0 12px}.skillbox p{margin:0;color:var(--muted);font-size:14px}.workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:18px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.025)}.step b{display:block;color:var(--cyan);font-size:12px;letter-spacing:.1em;margin-bottom:8px}.step span{font-weight:700;font-size:14px}.step p{font-size:12px;color:var(--muted);margin:7px 0 0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:25px}.aboutbox{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}.aboutbox p{color:var(--muted);font-size:14px}.contact{background:linear-gradient(120deg,rgba(139,92,246,.2),rgba(6,182,212,.1));border:1px solid var(--line);border-radius:24px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}.contact h2{margin-top:0}.contact p{color:var(--muted);margin-bottom:0}footer{padding:28px 0 40px;color:#777f95;font-size:12px;border-top:1px solid var(--line);margin-top:50px}.small{font-size:12px;color:var(--muted)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:60px 0 45px;gap:25px}.hero-card{min-height:250px}.grid{grid-template-columns:1fr 1fr}.workflow{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head .sub{margin-top:8px}.contact{display:block}.contact .btn{margin-top:20px}}
+@media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}.nav{align-items:flex-start}.navlinks{gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:12px}.grid,.skillgrid,.about{grid-template-columns:1fr}.workflow{grid-template-columns:1fr 1fr}h1{font-size:52px}.intro{font-size:16px}.hero-card .big{font-size:64px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <nav class="nav"><a class="brand" href="#top">JYOTHIKA<span>.</span></a><div class="navlinks"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#approach">Workflow</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+</header>
+<main id="top" class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow"><i class="dot"></i> AI VIDEO EDITOR · INTERN CANDIDATE</div>
+      <h1>Ideas into<br><span class="gradient">scroll-stopping</span><br>stories.</h1>
+      <p class="intro">I'm Jyothika, a creative beginner exploring AI-powered video creation and short-form advertising. I turn concepts, scripts and visual references into engaging content using AI tools and thoughtful editing.</p>
+      <div class="actions"><a class="btn primary" href="#work">Explore my work ↓</a><a class="btn" href="mailto:ksjyothika15@gmail.com">Contact me ↗</a></div>
+      <div class="tagrow"><span class="tag">AI-assisted video</span><span class="tag">Short-form content</span><span class="tag">Creative prompting</span></div>
+    </div>
+    <div class="hero-card"><div class="kicker">CREATIVE PROFILE / 01</div><div class="big">AI<span class="gradient">×</span>EDIT</div><p>Curious about visual storytelling, ad pacing and making every generation count.</p><div class="tagrow"><span class="tag">Canva</span><span class="tag">CapCut</span><span class="tag">Kling AI</span><span class="tag">Sora</span></div></div>
+  </section>
+
+  <section id="work">
+    <div class="section-head"><div><div class="kicker">Selected work & concepts</div><h2>Creative projects</h2></div><p class="sub">A transparent look at my current creative practice and the ad concepts I plan to build next. Proposed concepts are not presented as completed client work.</p></div>
+    <div class="grid">
+      <article class="card project"><div class="project-visual"><span class="format">01 / Short-form video</span></div><div class="project-body"><span class="status completed">Completed creative practice</span><h3>Instagram Reels & Shorts</h3><p>Short-form content experiments focused on clear visual flow, engaging presentation and social-first formats.</p><div class="tagrow"><span class="tag">CapCut</span><span class="tag">Canva</span><span class="tag">9:16</span></div></div></article>
+      <article class="card project"><div class="project-visual" style="background:linear-gradient(135deg,#4a2942,#171a2a)"><span class="format">02 / Fashion showcase</span></div><div class="project-body"><span class="status completed">Completed creative practice</span><h3>Fashion & Outfit Showcases</h3><p>Fashion-focused visual concepts and outfit showcases using AI-generated imagery and creative presentation.</p><div class="tagrow"><span class="tag">Gemini</span><span class="tag">ChatGPT</span><span class="tag">Visual design</span></div></div></article>
+      <article class="card project"><div class="project-visual" style="background:linear-gradient(135deg,#163c4a,#171a2a)"><span class="format">03 / Product promotion</span></div><div class="project-body"><span class="status completed">Completed creative practice</span><h3>Product Promotional Content</h3><p>Product-led promotional video concepts developed through editing practice and visual storytelling.</p><div class="tagrow"><span class="tag">Canva</span><span class="tag">CapCut</span><span class="tag">Ad concepts</span></div></div></article>
+      <article class="card project"><div class="project-visual" style="background:linear-gradient(135deg,#243c6a,#171a2a)"><span class="format">04 / Performance ad</span></div><div class="project-body"><span class="status concept">Proposed portfolio project</span><h3>EdTech App Performance Ad</h3><p>Planned 15–20 second student-focused ad: opening hook, learning pain point, product benefit, captions and CTA.</p><div class="tagrow"><span class="tag">Veo / Flow to learn</span><span class="tag">9:16 → 1:1</span><span class="tag">Captions</span></div></div></article>
+      <article class="card project"><div class="project-visual" style="background:linear-gradient(135deg,#5a3428,#171a2a)"><span class="format">05 / Consumer brand</span></div><div class="project-body"><span class="status concept">Proposed portfolio project</span><h3>Consumer Product Ad</h3><p>Planned product ad with AI-generated scenes, consistent visual style, sound effects, music and a branded outro.</p><div class="tagrow"><span class="tag">Kling AI</span><span class="tag">CapCut</span><span class="tag">SFX</span></div></div></article>
+      <article class="card project"><div class="project-visual" style="background:linear-gradient(135deg,#3d315e,#171a2a)"><span class="format">06 / Reference recreation</span></div><div class="project-body"><span class="status concept">Proposed portfolio project</span><h3>Reference Ad Recreation</h3><p>Planned practice in analysing a reference ad's hook, pacing, expressions, framing and visual rhythm, then creating an original version.</p><div class="tagrow"><span class="tag">Prompt planning</span><span class="tag">Pacing</span><span class="tag">Revisions</span></div></div></article>
+    </div>
+    <div class="note"><strong>Portfolio honesty note:</strong> The first three entries describe the types of creative work I've practised. The final three are proposed practice briefs, not completed campaigns or paid client projects. Video preview links can be added as the work is produced.</div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head"><div><div class="kicker">Tools & capabilities</div><h2>My creative toolkit</h2></div><p class="sub">Tools I have used are separated from tools I am interested in learning, so my skill level stays clear.</p></div>
+    <div class="skillgrid">
+      <div class="skillbox"><h3>Video editing · Used</h3><p>CapCut, Canva — assembling short-form content, visual layouts and promotional concepts.</p></div>
+      <div class="skillbox"><h3>AI tools · Used</h3><p>Kling AI, Sora, Gemini and ChatGPT — AI-assisted visual exploration, ideation and prompt development.</p></div>
+      <div class="skillbox"><h3>Creative formats · Practised</h3><p>Instagram Reels, YouTube Shorts, product promotions, fashion showcases and AI-generated images.</p></div>
+      <div class="skillbox"><h3>Currently learning</h3><p>Google Flow / Veo workflows, reference-ad analysis, 9:16 and 1:1 ad delivery, audio polish and structured revision workflows.</p></div>
+    </div>
+  </section>
+
+  <section id="approach">
+    <div class="section-head"><div><div class="kicker">How I approach an ad</div><h2>A repeatable workflow</h2></div><p class="sub">A practical workflow aligned with performance-ad production: plan first, generate selectively, edit for clarity, then prepare platform formats.</p></div>
+    <div class="workflow">
+      <div class="step"><b>01 / UNDERSTAND</b><span>Script & reference</span><p>Identify audience, hook, message, visual style and call to action.</p></div>
+      <div class="step"><b>02 / PLAN</b><span>Prompts & scenes</span><p>Break the ad into scenes and write specific prompts before generating.</p></div>
+      <div class="step"><b>03 / EDIT</b><span>Cut & polish</span><p>Arrange clips, add captions, music, sound effects and brand outro.</p></div>
+      <div class="step"><b>04 / DELIVER</b><span>Review & resize</span><p>Check feedback, revise and export 9:16 and 1:1 versions.</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-head"><div><div class="kicker">A little about me</div><h2>Creative mindset. Tech background.</h2></div></div>
+    <div class="about">
+      <div class="aboutbox"><h3>Jyothika</h3><p>I'm a second-year B.Tech Computer Science and Engineering student at Aditya University, Surampalem, with a current CGPA of 8.72. I enjoy experimenting with AI tools and creating visual content. I'm seeking an opportunity to learn from a creative team and contribute with curiosity, consistency and attention to detail.</p></div>
+      <div class="aboutbox"><h3>What I bring</h3><p>Willingness to learn new AI video workflows, prompt carefully before generating, follow references, accept feedback and improve quickly. I am an entry-level candidate and do not claim professional agency or client experience.</p><p class="small">Education: B.Tech, Computer Science & Engineering · Expected graduation: 2029</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact"><div><div class="kicker">Let's create something</div><h2>Have a brief in mind?</h2><p>I'm open to AI video editor internship opportunities and creative collaborations.</p></div><a class="btn primary" href="mailto:ksjyothika15@gmail.com?subject=AI%20Video%20Editor%20Internship">Email Jyothika ↗</a></div>
+    <p class="small" style="margin-top:15px">Email: ksjyothika15@gmail.com · Phone: +91 8885353464 · Location: India</p>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Jyothika · AI Video Editor Portfolio <span style="float:right">Built for creative opportunities</span></div></footer>
+</body>
+</html>
